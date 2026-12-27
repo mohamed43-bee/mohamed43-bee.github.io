@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>خمنني — لعبة الكلمة العربي اليومية</title>
-<meta name="description" content="كلمة عربية واحدة كل يوم، ٦ محاولات، وسلسلة تكبر مع كل كلمة تحلها. تطبيق أندرويد ٢.٦ ميجا، مجاني وبدون إعلانات.">
+<title>خمنني — كلمة عربية سرية كل يوم</title>
+<meta name="description" content="كلمة عربية سرية كل يوم، وست محاولات تكتشفها. تطبيق أندرويد ٢.٦ ميجا، مجاني وبدون إعلانات.">
 <meta name="theme-color" content="#0F3D3A">
 <meta property="og:type" content="website">
-<meta property="og:title" content="خمنني — لعبة الكلمة العربي اليومية">
-<meta property="og:description" content="كلمة عربية واحدة كل يوم، ٦ محاولات، وسلسلة تكبر مع كل كلمة تحلها.">
+<meta property="og:title" content="خمنني — كلمة عربية سرية كل يوم">
+<meta property="og:description" content="كلمة عربية سرية كل يوم، وست محاولات تكتشفها.">
 <meta property="og:image" content="icon.png">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
@@ -21,59 +21,79 @@ html,body{background:#0F3D3A;color:#F5DABF;-webkit-font-smoothing:antialiased}
 body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;direction:rtl;max-width:480px;margin:0 auto;
   padding:0 0 env(safe-area-inset-bottom)}
 a{text-decoration:none;color:inherit}
-.hero{padding:26px 22px 0;text-align:center}
-.brand{display:flex;align-items:center;justify-content:center;gap:8px;color:#BFD3B0;font-size:12.5px;opacity:.9}
-.brand i{width:6px;height:6px;border-radius:50%;background:#B98B1D;display:inline-block}
-h1{font-size:46px;font-weight:800;margin:14px 0 6px;letter-spacing:-1px}
-.sub{color:#E0BC9E;opacity:.9;font-size:15.5px;line-height:1.75;max-width:330px;margin:0 auto 22px}
-.meta{color:#C9A78E;font-size:13px;opacity:.85;margin:12px 0 26px}
-.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:60px;border-radius:18px;
+.hero{padding:44px 22px 0;text-align:center}
+h1{font-size:48px;font-weight:800;letter-spacing:-1.2px;line-height:1.1}
+.sub{color:#E0BC9E;font-size:16px;line-height:1.75;max-width:320px;margin:14px auto 24px}
+.cta{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;height:60px;border-radius:18px;
   background:linear-gradient(180deg,#E5B84C 0%,#C0911F 100%);color:#122B27;font-weight:800;font-size:19px;
-  box-shadow:0 10px 24px rgba(185,139,29,.28), inset 0 1px 0 rgba(255,255,255,.35);-webkit-tap-highlight-color:transparent}
+  box-shadow:0 10px 24px rgba(185,139,29,.26), inset 0 1px 0 rgba(255,255,255,.35);-webkit-tap-highlight-color:transparent}
 .cta:active{transform:translateY(1px)}
-.cta small{font-weight:600;font-size:13px;opacity:.72}
-.phone{width:252px;margin:0 auto;border-radius:36px;border:8px solid #0A2B27;overflow:hidden;
-  box-shadow:0 24px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(245,218,191,.12), 0 0 60px rgba(185,139,29,.12);background:#0F3D3A}
+.cta span{font-weight:600;font-size:13.5px;opacity:.72}
+.meta{color:#C9A78E;font-size:12.5px;line-height:1.9;opacity:.9;margin:13px 0 28px}
+.phone{width:250px;margin:0 auto;border-radius:36px;border:8px solid #0A2B27;overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(245,218,191,.12), 0 0 60px rgba(185,139,29,.10);background:#0F3D3A}
 .phone img{width:100%;display:block;height:auto}
-.features{padding:34px 22px 8px}
-.features h2{font-size:13px;color:#BFD3B0;font-weight:700;margin-bottom:14px;opacity:.85}
-.row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(245,218,191,.09)}
-.row:last-child{border-bottom:0}
-.ico{flex:0 0 42px;height:42px;border-radius:13px;background:#154B46;display:flex;align-items:center;justify-content:center;
-  color:#E5B84C;font-weight:800;font-size:17px;border:1px solid rgba(245,218,191,.10)}
-.row b{display:block;font-size:15.5px;font-weight:700;margin-bottom:3px}
-.row span{font-size:13.5px;color:#C9A78E;line-height:1.6;display:block}
-.quote{margin:22px 22px 26px;padding:18px;border-radius:16px;background:#0A2B27;border:1px solid rgba(245,218,191,.08);
-  font-size:14px;line-height:1.8;color:#E0BC9E}
-.quote b{color:#F5DABF}
-.final{padding:0 22px 10px}
-.final .cta{height:64px}
-.final p{text-align:center;margin-top:12px}
-footer{padding:22px;text-align:center;color:#8FA79A;font-size:11.5px;line-height:1.9;opacity:.75}
-footer .gold{color:#B98B1D}
+section{padding:40px 22px 0}
+h2{font-size:23px;font-weight:800;letter-spacing:-.3px;margin-bottom:6px}
+.demo{display:flex;flex-direction:column;gap:6px;align-items:center;margin:4px 0 20px}
+.demo .row{display:flex;gap:6px}
+.tile{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+  font-size:16px;font-weight:700;background:transparent;border:1px solid rgba(245,218,191,.16);color:#F5DABF}
+.tile.g{background:#3E8A56;border-color:#3E8A56;color:#0C2A1C}
+.tile.y{background:#B98B1D;border-color:#B98B1D;color:#1A1200}
+.tile.x{background:#154B46;border-color:#154B46;color:rgba(245,218,191,.45)}
+.steps{list-style:none;display:flex;flex-direction:column;gap:16px}
+.steps li{position:relative;padding-right:34px;font-size:14.5px;line-height:1.85;color:#E0BC9E}
+.steps li b{color:#F5DABF;font-weight:700}
+.steps li::before{content:'';position:absolute;right:0;top:9px;width:18px;height:18px;border-radius:6px;
+  background:#154B46;border:1px solid rgba(229,184,76,.35)}
+.steps li::after{content:'';position:absolute;right:7.5px;top:15px;width:3px;height:3px;border-radius:50%;background:#E5B84C}
+.c-green{color:#7FBF95;font-weight:700}
+.c-gold{color:#E5B84C;font-weight:700}
+.c-gray{color:#A9BCB2;font-weight:700}
+.feat{display:flex;flex-direction:column;gap:14px}
+.feat div{font-size:14.5px;line-height:1.8;color:#C9A78E}
+.feat b{color:#F5DABF;font-weight:700}
+footer{padding:34px 22px 40px;text-align:center;color:#8FA79A;font-size:12px;opacity:.8}
 </style>
 </head>
 <body>
+
 <div class="hero">
-  <div class="brand"><i></i>لعبة عربية يومية</div>
   <h1>خمنني</h1>
-  <p class="sub">كلمة عربية واحدة كل يوم.<br>٦ محاولات، وسلسلة تكبر مع كل كلمة تحلها.</p>
-  <a class="cta" href="https://github.com/mohamed43-bee/khamneny/releases/download/v1.0.0/khamneny-1.0.0.apk" download>حمّل التطبيق <small>٢.٦ ميجا</small></a>
-  <p class="meta">أندرويد · مجاني · بدون إعلانات</p>
+  <p class="sub">كلمة عربية سرية كل يوم، وست محاولات تكتشفها.</p>
+  <a class="cta" href="https://github.com/mohamed43-bee/khamneny/releases/download/v1.0.0/khamneny-1.0.0.apk" download>حمّل التطبيق <span>· ٢.٦ ميجا</span></a>
+  <p class="meta">أندرويد · مجاني · بدون إعلانات · مفيش تسجيل</p>
   <div class="phone"><img src="game.png" alt="شاشة اللعبة" width="412" height="645" loading="eager"></div>
 </div>
-<section class="features">
-  <h2>إيه اللي جواه</h2>
-  <div class="row"><div class="ico">١</div><div><b>كلمة جديدة كل يوم</b><span>بتتغير بعد الفجر، ومفيش كلمة بتتكرر قبل سنتين.</span></div></div>
-  <div class="row"><div class="ico">٢</div><div><b>٦ محاولات ولوحة عربية</b><span>لوحة مفاتيح عربية كاملة، والألوان تقولك الحرف في مكانه ولا لأ.</span></div></div>
-  <div class="row"><div class="ico">٣</div><div><b>سلسلة ونقاط ومتجر</b><span>سلسلة الأيام بتكبر مع كل فوز، والنقاط بتفتح تلميحات.</span></div></div>
-  <div class="row"><div class="ico">٤</div><div><b>لوحة الشرف والكليات</b><span>ترتيب اللاعبين وترتيب الكليات، وإشعار يومي ٨م لو فعّلته.</span></div></div>
+
+<section>
+  <h2>إزاي تلعب</h2>
+  <div class="demo" aria-hidden="true">
+    <div class="row"><div class="tile x">ب</div><div class="tile x">ر</div><div class="tile y">م</div><div class="tile x">ي</div><div class="tile g">ل</div></div>
+    <div class="row"><div class="tile g">ت</div><div class="tile x">د</div><div class="tile y">م</div><div class="tile x">ي</div><div class="tile x">ر</div></div>
+    <div class="row"><div class="tile g">ت</div><div class="tile g">م</div><div class="tile g">ث</div><div class="tile g">ا</div><div class="tile g">ل</div></div>
+  </div>
+  <ul class="steps">
+    <li>ابدأ بأي كلمة. أي كلمة من ٥ حروف، مش شرط تكون هي.</li>
+    <li>اللعبة هتلوّن الحروف: <span class="c-green">أخضر</span> يعني الحرف في مكانه الصح، <span class="c-gold">أصفر</span> يعني الحرف في الكلمة بس في مكان تاني، <span class="c-gray">رمادي</span> يعني مش موجود فيها خالص.</li>
+    <li>كل محاولة بتقرّبك. قلّل الاحتمالات لحد ما توصل.</li>
+    <li>الكلمة بتتغير بعد الفجر كل يوم، ومفيش كلمة بتتكرر قبل سنتين.</li>
+    <li>ولو حبيت، فيه فيديو شرح جوه اللعبة نفسها.</li>
+  </ul>
 </section>
-<div class="quote"><b>مفيش تسجيل ومفيش حساب.</b> بتكتب اسمك وكليتك مرة، وبعدها تلعب على طول.</div>
-<div class="final">
-  <a class="cta" href="https://github.com/mohamed43-bee/khamneny/releases/download/v1.0.0/khamneny-1.0.0.apk" download>حمّل التطبيق <small>٢.٦ ميجا</small></a>
-  <p class="meta">أندرويد ٦ وأحدث · آخر نسخة ١.٠.٠</p>
-</div>
-<footer>خمنني <span class="gold">·</span> لعبة الكلمة العربي اليومية<br>اتعملت بحب في مصر</footer>
+
+<section>
+  <h2>إيه اللي جواه</h2>
+  <div class="feat">
+    <div><b>سلسلة الأيام</b> — كل يوم بتحلها بتزيد سلسلتك، وتصفّر لو فوّتّ يوم.</div>
+    <div><b>نقاط ومتجر</b> — النقاط اللي بتجمعها تفتحلك تلميحات.</div>
+    <div><b>لوحة الشرف</b> — ترتيب اللاعبين وترتيب الكليات.</div>
+    <div><b>إشعار يومي</b> — لو فعّلته، تفكّرك الساعة ٨ لو لسه محلتهاش.</div>
+  </div>
+</section>
+
+<footer>خمنني — اتعملت بحب في مصر.</footer>
+
 </body>
 </html>
